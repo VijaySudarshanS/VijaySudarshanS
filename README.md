@@ -1,5 +1,10 @@
 # 💫 About Me:
-I'm a Computer Science graduate building my foundation in Core Java and software development.<br><br>Currently focused on strengthening my programming fundamentals through hands-on projects, problem solving, and consistent practice.<br><br>I enjoy learning by building things, experimenting with new technologies, and understanding how things work under the hood.<br><br>Currently learning:<br>• Core Java<br>• Programming fundamentals<br>• Git & GitHub<br>• Web development
+# Hi 👋 I'm Vijay​‌
+🌱 Learning Java, Python, AI & Machine Learning
+
+💻 Building chatbot and RAG projects
+
+🚀 Open to Software Development opportunities
 
 
 ## 🌐 Socials:
