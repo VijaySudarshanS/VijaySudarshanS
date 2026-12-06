@@ -11,6 +11,9 @@ I'm a Computer Science graduate building my foundation in Core Java and software
 ![](https://github-readme-stats.shion.dev/api?username=VijaySudarshanS&theme=cobalt&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=VijaySudarshanS&theme=cobalt&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=VijaySudarshanS&theme=cobalt&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+https://komarev.com/ghpvc/?username=VijaySudarshanS
+
 #kaalaantargata
 #Sarvaayudeshwaraayanamaha
 
