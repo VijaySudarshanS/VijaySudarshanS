@@ -1,5 +1,6 @@
 # 💫 About Me:
-# Hi 👋 I'm Vijay​‌
+: Bhagavate Chakraraajaaya Namaha :
+_# Hi 👋 I'm Vijay Sudarshan S_​‌
 🌱 Learning Java, Python, AI & Machine Learning
 
 💻 Building chatbot and RAG projects
@@ -18,6 +19,7 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=VijaySudarshanS&theme=cobalt&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 ![](https://komarev.com/ghpvc/?username=VijaySudarshanS&label=Profile%20Views&color=brightgreen&style=for-the-badge)
 
-#kaalaantargata
+#kaalaantargata.mauna
 #Sarvaayudeshwaraayanamaha
+#Chakraraajaaya Namaha
 
